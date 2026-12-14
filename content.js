@@ -102,6 +102,7 @@ window.CONTENT = {
      hinweis: "Support", "Abendkasse", "Termin noch offen" oder ""
   --------------------------------------------------------------------- */
   shows: [
+    { datum: "2026-12-26", stadt: "Berlin", venue: "Schokoladen", tickets: "", hinweis: "mit Menstruationsmassaker" },
     { datum: "2026-12-05", stadt: "Greifswald", venue: "IKuWo", tickets: "", hinweis: "" },
 
     { datum: "2026-08-09", stadt: "Nürnberg", venue: "CSD Nürnberg", tickets: "", hinweis: "" },
